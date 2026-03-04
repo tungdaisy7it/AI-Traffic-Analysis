@@ -708,21 +708,6 @@ python scripts/test_alpr.py --input_source path/to/image_or_video
 
 ---
 
-## Citation
-
-If this project helps your research or deployment, please cite:
-
-```bibtex
-@misc{trafficcam2025,
-  title        = {TrafficCam: Traffic Surveillance and License Plate Recognition},
-  author       = {Nguyen, Tung},
-  year         = {2025},
-  howpublished = {\url{https://github.com/tungedng2710/license-plate-recognition}}
-}
-```
-
----
-
 ## License
 
 Copyright (C) 2023-2026 TonAI Vision Lab
