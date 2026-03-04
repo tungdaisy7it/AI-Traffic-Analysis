@@ -1,14 +1,4 @@
 
-
-<h1 align="center">TonAI Vision Lab - TrafficCam</h1>
-
-<p align="center">
-  <strong>License Plate Recognition (ALPR) and Traffic Surveillance System</strong>
-</p>
-
-![Demo](data/assets/demo.jpg)
-![Demo](data/assets/demo2.png)
-
 ---
 
 ## Table of Contents
